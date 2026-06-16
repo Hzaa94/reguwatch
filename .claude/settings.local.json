@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sed 's/=.*/=<redacted>/' .env.local)",
+      "Read(//c/c/projects/reguwatch/node_modules/@anthropic-ai/sdk/**)"
+    ]
+  }
+}
